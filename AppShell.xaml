@@ -1,0 +1,29 @@
+<Shell
+    x:Class="MauiAppShellBinding.AppShell"
+    xmlns:local="clr-namespace:MauiAppShellBinding"
+    Shell.FlyoutBehavior="Flyout"
+    x:DataType="local:AppShellModel"
+    Title="MauiAppShellBinding">
+
+    <ShellContent
+        Title="Item 1 (Always visible)"
+        ContentTemplate="{DataTemplate local:MainPage}"
+        Route="MainPage"
+        Shell.FlyoutItemIsVisible="True"/>
+    <ShellContent
+        Title="Item 2 (Visibility bound)"
+        ContentTemplate="{DataTemplate local:MainPage}"
+        Route="MainPage"
+        Shell.FlyoutItemIsVisible="{Binding IsItem2Visible}"/>
+    <ShellContent
+        Title="Item 3 (Visibility code-behind)"
+        ContentTemplate="{DataTemplate local:MainPage}"
+        Route="MainPage"
+        Shell.FlyoutItemIsVisible="True"/>
+    <ShellContent
+        Title="Item 4 (Always invisible)"
+        ContentTemplate="{DataTemplate local:MainPage}"
+        Route="MainPage"
+        Shell.FlyoutItemIsVisible="False" />
+
+</Shell>

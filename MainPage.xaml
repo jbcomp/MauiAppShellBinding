@@ -1,0 +1,17 @@
+﻿<ContentPage x:Class="MauiAppShellBinding.MainPage">
+
+    <VerticalStackLayout>
+        <Label Margin="10,50,10,10" Text="Step 1: Open the shell menu - there should be 3 visible items" />
+
+        <Button Margin="10,10,10,10" Text="Step 2: Toggle Visibility to False" Clicked="Button_Clicked" />
+
+        <Label Margin="10,10,10,10" Text="Step 3: Open the shell menu - there should be 1 visible item" />
+
+        <Button Margin="10,10,10,10" Text="Step 4: Toggle Visibility to True" Clicked="Button_Clicked" />
+
+        <Label Margin="10,10,10,10" Text="Step 5: Open the shell menu - there should be 3 visible item" />
+        <Label Margin="20,10,10,10" Text="... But there are only 2 - the bound item is still invisible" />
+
+    </VerticalStackLayout>
+
+</ContentPage>
